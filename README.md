@@ -1,4 +1,4 @@
-# CodeAlpha Chatbot
+# Chatbot
 A simple rule-based chatbot built in Python 
 ## How to run
 python chatbot.py
