@@ -1,5 +1,5 @@
 # CodeAlpha Chatbot
-A simple rule-based chatbot built in Python for the CodeAlpha internship.
+A simple rule-based chatbot built in Python 
 ## How to run
 python chatbot.py
 ## Supported inputs
